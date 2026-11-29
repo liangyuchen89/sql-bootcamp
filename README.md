@@ -1,18 +1,18 @@
 # SQL Bootcamp
 
-SQL 學習練習與參考資料。
+SQL learning exercises and reference materials.
 
-## 練習檔案
+## Exercises
 
-- `SQL-1.sql` 至 `SQL-6.sql`：六份 SQL 練習原檔。
+- `SQL-1.sql` through `SQL-6.sql`: six original SQL practice files.
 
-## 參考資料
+## Reference Materials
 
 - `SQL Cheatsheet.pdf`
 - `SQL Cheatsheet Visual Joins.pdf`
 
-## 使用方式
+## Usage
 
-SQL 查詢需要對應的資料庫及資料表；本 repository 未包含資料庫或資料集。請依練習環境選取所需查詢執行。
+The queries require the corresponding database and tables. This repository does not include a database or datasets. Select and run the queries appropriate for your practice environment.
 
-檔案保留提供時的原始內容，尚未在資料庫中驗證執行結果。
+The SQL and PDF files retain their original contents. Query results have not been validated against a database.
